@@ -1,0 +1,95 @@
+/* PENGATURAN DASAR */
+body {
+margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #F3EBDD;
+    color: #30211F;
+}
+
+/* JUDUL HALAMAN PROYEK */
+.project-header {
+    background-color: #6B2D3A;
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.project-header h1 {
+    font-size: 32px;
+}
+
+/* DAFTAR PROYEK */
+.project-container {
+    max-width: 900px;
+    margin: 35px auto;
+    padding: 15px;
+}
+
+/* KARTU PROYEK */
+.project-card {
+    background-color: #BD9188;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 18px;
+    text-align: center;
+}
+
+.project-card h2 {
+    color: #6B2D3A;
+}
+
+.project-card p {
+    line-height: 1.7;
+}
+
+/* TOMBOL */
+.project-card a,
+.theater-section a {
+    display: inline-block;
+    background-color: #6B2D3A;
+    color: white;
+    padding: 12px 22px;
+    margin-top: 12px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+/* HALAMAN DETAIL TEATER */
+.theater-section {
+    background-color: #F3EBDD;
+    padding: 30px;
+    margin: 35px auto;
+    max-width: 850px;
+    border-radius: 15px;
+}
+
+.theater-section h1,
+.theater-section h2 {
+    color: #6B2D3A;
+}
+
+.theater-section p,
+.theater-section li {
+    line-height: 1.8;
+}
+
+.theater-image {
+    width: 100%;
+    height: 350px;
+    background-color: #E5D3C0;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.theater-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 25px;
+}
